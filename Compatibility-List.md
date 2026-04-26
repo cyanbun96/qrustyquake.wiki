@@ -4,11 +4,14 @@ To be added to this table, the map/mod has to be completed without any major seq
 If a mod includes secret levels or additional maps, they need to be considered in the rating too.
 
 The ratings are as follows:
+
 ### Type
 Is it a mod or a single custom map?
 Mods get a single rating with the worst-performing map defining the scores. If a mod is rated 1/3 in performance or visuals but includes many different maps it might still be playable for the most part.
+
 ### Title
 Full map/mod title.
+
 ### Performance
 Evaluated on a modern x86_64 machine at 640x480 resolution.
 
@@ -39,12 +42,16 @@ Visual artifacts that contribute to this score include:
 - Unfiltered textures resulting in excessive pixelation
 - Alias model warping
 - Low color-depth skyboxes
-- Limited palette leading to further graininess 
+- Limited palette leading to further graininess
+
 A high rating here does not necessarily imply a bad experience, just a very "qrusty" one.
+
 ### Comment
 If only a single map or section of a mod is causing issues, it will be mentioned here.
+
 ### Version
 Only engine version itself for major releases, or version and last 7 characters of the commit hash for development versions.
+
 ### Reporter
 Name of the tester.
 
