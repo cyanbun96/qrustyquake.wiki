@@ -1,6 +1,5 @@
 This list is intended to give players a general overview of how well they should expect Qrusty Quake to perform with various mods.
 
-
 To be added to this table, the map/mod has to be completed without any major sequence skips, but not necessarily to 100% kills/secrets.
 If a mod includes secret levels or additional maps, they need to be considered in the rating too.
 
