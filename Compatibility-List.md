@@ -1,7 +1,7 @@
 This list is intended to give players a general overview of how well they should expect Qrusty Quake to perform with various mods. The ratings are as follows:
 # Type
 Is it a mod or a single custom map?
-Mods get a single rating with the worst-performing map being defining the scores. If a mod is rated 1/3 in performance or visuals but includes many different maps it might still be playable for the most part.
+Mods get a single rating with the worst-performing map defining the scores. If a mod is rated 1/3 in performance or visuals but includes many different maps it might still be playable for the most part.
 # Title
 Full map/mod title
 # Performance
