@@ -1,4 +1,10 @@
-This list is intended to give players a general overview of how well they should expect Qrusty Quake to perform with various mods. The ratings are as follows:
+This list is intended to give players a general overview of how well they should expect Qrusty Quake to perform with various mods.
+
+
+To be added to this table, the map/mod has to be completed without any major sequence skips, but not necessarily to 100% kills/secrets.
+If a mod includes secret levels or additional maps, they need to be considered in the rating too.
+
+The ratings are as follows:
 # Type
 Is it a mod or a single custom map?
 Mods get a single rating with the worst-performing map defining the scores. If a mod is rated 1/3 in performance or visuals but includes many different maps it might still be playable for the most part.
@@ -6,16 +12,25 @@ Mods get a single rating with the worst-performing map defining the scores. If a
 Full map/mod title.
 # Performance
 Evaluated on a modern x86_64 machine at 640x480 resolution.
+
 3/3: Perfectly smooth 60+ FPS throughout
+
 2/3: Smooth enough, with some sections dropping below 60, but no lower than 20-30 FPS on average
+
 1/3: Playable, but very laggy at times (10-20 FPS)
+
 0/3: Unplayable: single-digit FPS
+
 # Visuals
 Assuming the settings for liquid alpha, mipmap rebuilding, and others are tuned appropriately.
 Separate from "crustiness", see below.
+
 3/3: No visual bugs or glitches of any kind
+
 2/3: Barely noticeable visual glitches that don't impact gameplay
+
 1/3: Moderate visual glitches that degrade gameplay experience
+
 0/3: Major visual glitches that make the map/mod unplayable
 # Crustiness
 Since Qrusty Quake is based on the original 1996 rendering engine, a lot of the visuals might not match the look modern map/mod developers intended when testing on a hardware-accelerated port.
@@ -33,9 +48,6 @@ If only a single map or section of a mod is causing issues, it will be mentioned
 Only engine version itself for major releases, or version and last 7 characters of the commit hash for development versions.
 # Reporter
 Name of the tester.
-
-To be added to this table, the map/mod has to be completed without any major sequence skips, but not necessarily to 100% kills/secrets.
-If a mod includes secret levels or additional maps, they need to be considered in the rating too.
 
 | Typ | Title | Prf | Vis | Crs | Comment | Version | Reporter |
 |:--|:--|:--|:--|:--|:--|:--|:--|
