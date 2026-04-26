@@ -4,12 +4,12 @@ To be added to this table, the map/mod has to be completed without any major seq
 If a mod includes secret levels or additional maps, they need to be considered in the rating too.
 
 The ratings are as follows:
-# Type
+### Type
 Is it a mod or a single custom map?
 Mods get a single rating with the worst-performing map defining the scores. If a mod is rated 1/3 in performance or visuals but includes many different maps it might still be playable for the most part.
-# Title
+### Title
 Full map/mod title.
-# Performance
+### Performance
 Evaluated on a modern x86_64 machine at 640x480 resolution.
 
 3/3: Perfectly smooth 60+ FPS throughout
@@ -20,7 +20,7 @@ Evaluated on a modern x86_64 machine at 640x480 resolution.
 
 0/3: Unplayable: single-digit FPS
 
-# Visuals
+### Visuals
 Assuming the settings for liquid alpha, mipmap rebuilding, and others are tuned appropriately.
 Separate from "crustiness", see below.
 
@@ -31,7 +31,7 @@ Separate from "crustiness", see below.
 1/3: Moderate visual glitches that degrade gameplay experience
 
 0/3: Major visual glitches that make the map/mod unplayable
-# Crustiness
+### Crustiness
 Since Qrusty Quake is based on the original 1996 rendering engine, a lot of the visuals might not match the look modern map/mod developers intended when testing on a hardware-accelerated port.
 Visual artifacts that contribute to this score include:
 - Banding in textures/lighting
@@ -41,14 +41,16 @@ Visual artifacts that contribute to this score include:
 - Low color-depth skyboxes
 - Limited palette leading to further graininess 
 A high rating here does not necessarily imply a bad experience, just a very "qrusty" one.
-# Comment
+### Comment
 If only a single map or section of a mod is causing issues, it will be mentioned here.
-# Version
+### Version
 Only engine version itself for major releases, or version and last 7 characters of the commit hash for development versions.
-# Reporter
+### Reporter
 Name of the tester.
 
-| Typ | Title | Prf | Vis | Crs | Comment | Version | Reporter |
+# Qrusty Quake Mod Compatibility List
+
+| Type | Title | Prf | Vis | Crs | Comment | Version | Reporter |
 |:--|:--|:--|:--|:--|:--|:--|:--|
 | Mod | Quake (id1) | 3/3 | 3/3 | 0/3 | Perfect | 0.8.0 | CyanBun96 |
 | Mod | Ter Shibboleth: Drake Redux | 0/3 | 0/3 | 3/3 | Unplayable | 0.8.0 | CyanBun96 |
