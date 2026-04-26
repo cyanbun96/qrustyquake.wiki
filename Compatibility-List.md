@@ -3,7 +3,7 @@ This list is intended to give players a general overview of how well they should
 Is it a mod or a single custom map?
 Mods get a single rating with the worst-performing map defining the scores. If a mod is rated 1/3 in performance or visuals but includes many different maps it might still be playable for the most part.
 # Title
-Full map/mod title
+Full map/mod title.
 # Performance
 Evaluated on a modern x86_64 machine at 640x480 resolution.
 3/3: Perfectly smooth 60+ FPS throughout
@@ -20,12 +20,12 @@ Separate from "crustiness", see below.
 # Crustiness
 Since Qrusty Quake is based on the original 1996 rendering engine, a lot of the visuals might not match the look modern map/mod developers intended when testing on a hardware-accelerated port.
 Visual artifacts that contribute to this score include:
-Banding in textures/lighting
-Fog graininess
-Unfiltered textures resulting in excessive pixelation
-Alias model warping
-Low color-depth skyboxes
-Limited palette leading to further graininess 
+- Banding in textures/lighting
+- Fog graininess
+- Unfiltered textures resulting in excessive pixelation
+- Alias model warping
+- Low color-depth skyboxes
+- Limited palette leading to further graininess 
 A high rating here does not necessarily imply a bad experience, just a very "qrusty" one.
 # Comment
 If only a single map or section of a mod is causing issues, it will be mentioned here.
