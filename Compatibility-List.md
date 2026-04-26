@@ -60,4 +60,5 @@ Name of the tester.
 | Type | Title | Prf | Vis | Crs | Comment | Version | Reporter |
 |:--|:--|:--|:--|:--|:--|:--|:--|
 | Mod | Quake (id1) | 3/3 | 3/3 | 0/3 | Perfect | 0.8.0 | CyanBun96 |
+| Mod | Dimension of the Machine | 2/3 | 2/3 | 1/3 | Launch horde maps manually, some console messages are broken | 0.8.0 | CyanBun96 |
 | Mod | Ter Shibboleth: Drake Redux | 0/3 | 0/3 | 3/3 | Unplayable | 0.8.0 | CyanBun96 |
