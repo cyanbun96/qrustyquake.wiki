@@ -1,6 +1,6 @@
 This list is intended to give players a general overview of how well they should expect Qrusty Quake to perform with various mods.
 
-To be added to this table, the map/mod has to be completed without any major sequence skips, but not necessarily to 100% kills/secrets.
+To be added to this table with performance and visual ratings higher than zero, the map/mod has to be completed without any major sequence skips, but not necessarily to 100% kills/secrets.
 If a mod includes secret levels or additional maps, they need to be considered in the rating too.
 
 The ratings are as follows:
@@ -60,6 +60,6 @@ Name of the tester.
 | Type | Title | Prf | Vis | Crs | Comment | Version | Reporter |
 |:--|:--|:--|:--|:--|:--|:--|:--|
 | Mod | Quake (id1) | 3/3 | 3/3 | 0/3 | Perfect | 0.8.0 | CyanBun96 |
-| Mod | Dimension of the Past (2021) | 3/3 | 3/3 | 0/3 | Some console messages are broken | 0.8.0 | CyanBun96 |
-| Mod | Dimension of the Machine | 2/3 | 2/3 | 1/3 | Launch horde maps manually, some console messages are broken | 0.8.0 | CyanBun96 |
+| Mod | Dimension of the Past (2021) | 3/3 | 3/3 | 0/3 | Some console messages are broken (fixed in 404fe35) | 0.8.0 | CyanBun96 |
+| Mod | Dimension of the Machine | 2/3 | 2/3 | 1/3 | Launch horde maps manually, some console messages are broken (fixed in 404fe35) | 0.8.0 | CyanBun96 |
 | Mod | Ter Shibboleth: Drake Redux | 0/3 | 0/3 | 3/3 | Unplayable | 0.8.0 | CyanBun96 |
