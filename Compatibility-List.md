@@ -64,3 +64,4 @@ Name of the tester.
 | Mod | Dimension of the Machine | 2/3 | 2/3 | 1/3 | Launch horde maps manually, some console messages are broken (fixed in 404fe35) | 0.8.0 | CyanBun96 |
 | Mod | Ter Shibboleth: Drake Redux | 0/3 | 0/3 | 3/3 | Unplayable | 0.8.0 | CyanBun96 |
 | Mod | Quake64 | --- | --- | --- | Unsupported | 0.8.0 | CyanBun96 |
+| Map | Slip Tripping (markiesm1) | 3/3 | 3/3 | 0/3 | Multiple sky texture support added in ccd05ff | 0.8.0 ccd05ff | CyanBun96 |
