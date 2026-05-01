@@ -59,10 +59,11 @@ Name of the tester.
 
 | Type | Title | Prf | Vis | Crs | Comment | Version | Reporter |
 |:--|:--|:--|:--|:--|:--|:--|:--|
-| Mod | Quake (id1) | 3/3 | 3/3 | 0/3 | Perfect | 0.8.0 | CyanBun96 |
-| Mod | Dimension of the Past (2021) | 3/3 | 3/3 | 0/3 | Some console messages are broken (fixed in 404fe35) | 0.8.0 | CyanBun96 |
-| Mod | Dimension of the Machine | 2/3 | 2/3 | 1/3 | Launch horde maps manually, some console messages are broken (fixed in 404fe35) | 0.8.0 | CyanBun96 |
-| Mod | Ter Shibboleth: Drake Redux | 0/3 | 0/3 | 3/3 | Unplayable | 0.8.0 | CyanBun96 |
-| Mod | Quake64 | --- | --- | --- | Unsupported | 0.8.0 | CyanBun96 |
-| Map | Slip Tripping (markiesm1) | 3/3 | 3/3 | 0/3 | Multiple sky texture support added in ccd05ff | 0.8.0 ccd05ff | CyanBun96 |
-| Mod | Solid Colors Jam | 2/3 | 2/3 | 3/3 | Start map uses two skies (added in ccd05ff), rocket ammo box texture is broken (partially fixed in 46f1893) | 0.8.0 46f1893 | CyanBun96 |
+| Mod | Quake (id1) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
+| Mod | Quake (2021) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
+| Mod | Dimension of the Past (2021) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
+| Mod | Dimension of the Machine | 2/3 | 2/3 | 1/3 | Launch horde maps manually | 0.8.1 | CyanBun96 |
+| Mod | Ter Shibboleth: Drake Redux | 0/3 | 0/3 | 3/3 | Unplayable | 0.8.1 | CyanBun96 |
+| Mod | Quake64 | --- | --- | --- | Unsupported | 0.8.1 | CyanBun96 |
+| Map | Slip Tripping (markiesm1) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
+| Mod | Solid Colors Jam | 2/3 | 2/3 | 3/3 | Rocket ammo box texture is broken | 0.8.1 | CyanBun96 |
