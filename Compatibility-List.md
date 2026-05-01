@@ -65,4 +65,4 @@ Name of the tester.
 | Mod | Ter Shibboleth: Drake Redux | 0/3 | 0/3 | 3/3 | Unplayable | 0.8.0 | CyanBun96 |
 | Mod | Quake64 | --- | --- | --- | Unsupported | 0.8.0 | CyanBun96 |
 | Map | Slip Tripping (markiesm1) | 3/3 | 3/3 | 0/3 | Multiple sky texture support added in ccd05ff | 0.8.0 ccd05ff | CyanBun96 |
-| Mod | Solid Colors Jam | 2/3 | 2/3 | 3/3 | Start map uses two skies (added in ccd05ff), rocket ammo box texture is broken | 0.8.0 ccd05ff | CyanBun96 |
+| Mod | Solid Colors Jam | 2/3 | 2/3 | 3/3 | Start map uses two skies (added in ccd05ff), rocket ammo box texture is broken (partially fixed in 46f1893) | 0.8.0 46f1893 | CyanBun96 |
