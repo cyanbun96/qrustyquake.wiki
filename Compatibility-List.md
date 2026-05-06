@@ -69,4 +69,5 @@ Name of the tester.
 | Mod | Quake64 | --- | --- | --- | Unsupported | 0.8.1 | CyanBun96 |
 | Map | Slip Tripping (markiesm1) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Mod | Arcane Dimensions (1.81) | 2/3 | 2/3 | 1/3 | Custom HUDs switching (bound to 'h' by default) is broken after a level change | 0.8.1 | CyanBun96 |
+| Mod | Underdark Overbright (1.1) | 3/3 | 2/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Mod | Solid Colors Jam | 2/3 | 2/3 | 3/3 | Rocket ammo box texture is broken | 0.8.1 | CyanBun96 |
