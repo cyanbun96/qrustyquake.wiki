@@ -4,9 +4,9 @@ Resurrect command causes an error with new weapons in Dissolution of Eternity (2
 
 Resurrect command breaks player hitbox when killed by squishing (9f4af50)
 
-## Will attempt to fix:
+Colored centerprints get written to system console incorrectly (8f37153)
 
-Colored centerprints get written to system console incorrectly
+## Will attempt to fix:
 
 ## Will NOT fix, probably:
 
