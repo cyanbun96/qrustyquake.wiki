@@ -72,3 +72,4 @@ Name of the tester.
 | Mod | Underdark Overbright (1.1) | 3/3 | 2/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Mod | Solid Colors Jam | 2/3 | 2/3 | 3/3 | Rocket ammo box texture is broken | 0.8.1 | CyanBun96 |
 | Mod | Meat Jam | 0/3 | 1/3 | 2/3 | meat_comfybythefire and meat_zbidou72 are unplayable, the other maps are laggy but playable to various degrees | 0.8.1 | CyanBun96 |
+| Mod | Honey | 3/3 | 3/3 | 1/3 | | 0.8.1 | CyanBun96 |
