@@ -75,3 +75,4 @@ Name of the tester.
 | Mod | Honey | 3/3 | 3/3 | 1/3 | | 0.8.1 | CyanBun96 |
 | Mod | The Altar of Storms | 3/3 | 2/3 | 1/3 | Some of the "fog" commands seem to be broken | 0.8.1 | CyanBun96 |
 | Map | Beyond Belief (in one map) | 3/3 | 3/3 | 0/3 | The original episode is also assumed to work fine | 0.8.1 | CyanBun96 |
+| Mod | Rubicon 2 | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96
