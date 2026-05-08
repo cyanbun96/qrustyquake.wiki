@@ -62,7 +62,7 @@ Name of the tester.
 | Mod | Quake (id1) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Mod | Quake (2021) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Mod | Scourge of Armagon (2021) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
-| Mod | Dissolution of Eternity (2021) | 3/3 | 3/3 | 0/3 | The maps are identical to the 1997 version, calling "resurrect" with new weapons causes an error | 0.8.1 | CyanBun96 |
+| Mod | Dissolution of Eternity (2021) | 3/3 | 3/3 | 0/3 | The maps are identical to the 1997 version, calling "resurrect" with new weapons causes an error (fixed in 2e81932) | 0.8.1 | CyanBun96 |
 | Mod | Dimension of the Past (2021) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Mod | Dimension of the Machine | 2/3 | 2/3 | 1/3 | Launch horde maps manually | 0.8.1 | CyanBun96 |
 | Mod | Ter Shibboleth: Drake Redux | 0/3 | 0/3 | 3/3 | Unplayable | 0.8.1 | CyanBun96 |
