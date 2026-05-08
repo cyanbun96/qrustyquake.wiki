@@ -12,4 +12,4 @@ Colored centerprints get written to system console incorrectly (8f37153)
 
 Multiple translucent surfaces on top of each other only display the closest one
 
-Two very close surfaces might get drawn in wrong order at a distance if one is a brush entity
+Two very close surfaces might get drawn in a wrong order at a distance if one is a brush entity
