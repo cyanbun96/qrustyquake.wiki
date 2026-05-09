@@ -8,6 +8,8 @@ Colored centerprints get written to system console incorrectly (8f37153)
 
 ## Will attempt to fix:
 
+Case-sensitivity causes files like Pak0.pak not to be found
+
 ## Will NOT fix, probably:
 
 Multiple translucent surfaces on top of each other only display the closest one
