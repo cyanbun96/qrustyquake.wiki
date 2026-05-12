@@ -78,3 +78,4 @@ Name of the tester.
 | Mod | Rubicon 2 | 3/3 | 2/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Mod | The Punishment Due | 3/3 | 3/3 | 1/3 | | 0.8.1 | CyanBun96 |
 | Mod | The Marcher Fortress | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
+| Mod | Func Map Jam 9 - Contract Revoked / Knave theme | 3/3 | 2/3 | 0/3 | | 0.8.1 | CyanBun96 |
