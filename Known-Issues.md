@@ -6,9 +6,9 @@ Resurrect command breaks player hitbox when killed by squishing (9f4af50)
 
 Colored centerprints get written to system console incorrectly (8f37153)
 
-## Will attempt to fix:
+Centerprints get logged to console repeatedly (005a18d)
 
-Centerprints get logged to console repeatedly
+## Will attempt to fix:
 
 ## Will NOT fix, probably:
 
