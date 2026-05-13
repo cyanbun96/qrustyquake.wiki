@@ -10,8 +10,6 @@ Centerprints get logged to console repeatedly (005a18d)
 
 ## Will attempt to fix:
 
-Arcane Dimensions: Custom HUDs switching (bound to 'h' by default) is broken after a level change
-
 ## Will NOT fix, probably:
 
 Multiple translucent surfaces on top of each other only display the closest one
