@@ -70,7 +70,7 @@ Name of the tester.
 | Map | Slip Tripping (markiesm1) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Mod | Arcane Dimensions (1.81) | 2/3 | 2/3 | 1/3 | Custom HUDs switching (bound to 'h' by default) is sometimes broken after a level change (AD bug, type "cmd csqcping" in console to fix) | 0.8.1 | CyanBun96 |
 | Mod | Underdark Overbright (1.1) | 3/3 | 2/3 | 0/3 | | 0.8.1 | CyanBun96 |
-| Mod | Solid Colors Jam | 2/3 | 2/3 | 3/3 | Rocket ammo box texture is broken | 0.8.1 | CyanBun96 |
+| Mod | Solid Colors Jam | 2/3 | 2/3 | 3/3 | Rocket ammo box texture is broken (fixed in d3a84c0) | 0.8.1 | CyanBun96 |
 | Mod | Meat Jam | 0/3 | 1/3 | 2/3 | meat_comfybythefire and meat_zbidou72 are unplayable, the other maps are laggy but playable to various degrees | 0.8.1 | CyanBun96 |
 | Mod | Honey | 3/3 | 3/3 | 1/3 | | 0.8.1 | CyanBun96 |
 | Mod | The Altar of Storms | 3/3 | 2/3 | 1/3 | Some of the "fog" commands seem to be broken | 0.8.1 | CyanBun96 |
