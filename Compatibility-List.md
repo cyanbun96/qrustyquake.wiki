@@ -82,3 +82,4 @@ Name of the tester.
 | Mod | Coffee Quake | 3/3 | 0/3 | 0/3 | e3m12_ww2 straight up doesn't render on WinQuake forks. All other maps work fine | 0.8.1 | CyanBun96 |
 | Mod | Xmas Jam 2018 | 0/3 | 2/3 | 1/3 | xmasjam2018_spipper is unplayable. All other maps work fine | 0.8.1 | CyanBun96 |
 | Map | Corrosive Eternity | 0/3 | --- | --- | Unplayable | 0.8.1 | CyanBun96 |
+| Map | Solomon's Tower (The Pentagonal Seal) | 3/3 | 3/3 | 1/3 | | 0.8.1 | CyanBun96 |
