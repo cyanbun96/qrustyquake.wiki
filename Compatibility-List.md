@@ -86,3 +86,4 @@ Name of the tester.
 | Map | November-Schlacht (vanisch013) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Map | Dimension of the Fused | 3/3 | 2/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Mod | Ritual | 3/3 | 2/3 | 0/3 | Lightmaps on liquids appear broken, consider disabling lit water | 0.8.1 | CyanBun96 |
+| Mod | Coppertone Summer Jam 2 v1.2 | 0/3 | 1/3 | 2/3 | ctsj2_radiatoryang is unplayable, other maps are mostly fine | 0.8.1 | CyanBun96 |
