@@ -88,3 +88,4 @@ Name of the tester.
 | Mod | Ritual | 3/3 | 2/3 | 0/3 | Lightmaps on liquids appear broken, consider disabling lit water | 0.8.1 | CyanBun96 |
 | Mod | Coppertone Summer Jam 2 v1.2 | 0/3 | 1/3 | 2/3 | ctsj2_radiatoryang is unplayable, other maps are mostly fine | 0.8.1 | CyanBun96 |
 | Mod | In Name Only Jam | 0/3 | 0/3 | 2/3 | parts of ino_naitelveni stop rendering randomly, other maps are playable | 0.8.1 | CyanBun96 |
+| Mod | Quake 30th Anniversary "Quickie #2" Speedmapping Jam! | 3/3 | 3/3 | 0/3 | 64u_tango has a sky that can only be loaded since a541e14 | 0.8.1 3db8475 | CyanBun96 |
