@@ -1,13 +1,5 @@
 ## Fixed in development version:
 
-Resurrect command causes an error with new weapons in Dissolution of Eternity (2e81932)
-
-Resurrect command breaks player hitbox when killed by squishing (9f4af50)
-
-Colored centerprints get written to system console incorrectly (8f37153)
-
-Centerprints get logged to console repeatedly (005a18d)
-
 ## Will attempt to fix:
 
 ## Will NOT fix, probably:
