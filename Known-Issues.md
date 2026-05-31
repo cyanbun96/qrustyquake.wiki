@@ -2,6 +2,8 @@
 
 ## Will attempt to fix:
 
+Dimension of the Past (2021) seems broken on aarch64 - the first door in e5m1 doesn't open
+
 ## Will NOT fix, probably:
 
 Low performance on some modern maps (impossible to fix without a major engine redesign)
