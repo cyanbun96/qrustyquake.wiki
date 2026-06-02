@@ -1,8 +1,8 @@
 ## Fixed in development version:
 
-## Will attempt to fix:
+Dimension of the Past (2021) seems broken on aarch64 - the first door in e5m1 doesn't open (ended up being a much bigger issue on non-x86 architectures) (5d7d97a)
 
-Dimension of the Past (2021) seems broken on aarch64 - the first door in e5m1 doesn't open
+## Will attempt to fix:
 
 ## Will NOT fix, probably:
 
