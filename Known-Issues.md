@@ -4,8 +4,6 @@ Dimension of the Past (2021) seems broken on aarch64 - the first door in e5m1 do
 
 ## Will attempt to fix:
 
-Some case-sensitivity "file not found" can be actually be avoided tying most likely variations of the file name
-
 ## Will NOT fix, probably:
 
 Low performance on some modern maps (impossible to fix without a major engine redesign)
