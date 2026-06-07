@@ -92,3 +92,4 @@ Name of the tester.
 | Mod | Quake Brutalist Jam III | 0/3 | 0/3 | 2/3 | qbj3_radiatoryang is totally unplayable, qbj3_zbidou72 is almost unplayable too, qbj3_cyn only loads from the start map on case-sensitive systems since 146e20f | 0.8.1 | CyanBun96 |
 | Mod | Raven Keep | 0/3 | 0/3 | 3/3 | | 0.8.1 | CyanBun96 |
 | Map | Azure Anesthetics | 3/3 | 3/3 | 0/3 | Both maps work without issues | 0.8.2 | CyanBun96 |
+| Mod | Liminal Spaces Jam | 3/3 | 3/3 | 2/3 | | 0.8.2 f17f4a6 | CyanBun96 |
