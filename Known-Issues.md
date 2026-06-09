@@ -6,6 +6,8 @@ Dimension of the Past (2021) seems broken on aarch64 - the first door in e5m1 do
 
 Quake From Memory's e2m1 has broken lit water
 
+Lit water is broken in Ritual
+
 ## Will NOT fix, probably:
 
 Low performance on some modern maps (impossible to fix without a major engine redesign)
