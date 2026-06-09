@@ -2,11 +2,11 @@
 
 Dimension of the Past (2021) seems broken on aarch64 - the first door in e5m1 doesn't open (ended up being a much bigger issue on non-x86 architectures) (5d7d97a)
 
+Lit water is broken in Ritual (fixed in d2071e3)
+
 ## Will attempt to fix:
 
 Quake From Memory's e2m1 has broken lit water
-
-Lit water is broken in Ritual
 
 ## Will NOT fix, probably:
 
