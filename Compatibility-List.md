@@ -93,3 +93,4 @@ Name of the tester.
 | Mod | Raven Keep | 0/3 | 0/3 | 3/3 | | 0.8.1 | CyanBun96 |
 | Map | Azure Anesthetics | 3/3 | 3/3 | 0/3 | Both maps work without issues | 0.8.2 | CyanBun96 |
 | Mod | Liminal Spaces Jam | 3/3 | 3/3 | 2/3 | | 0.8.2 f17f4a6 | CyanBun96 |
+| Mod | Quake From Memory | 3/3 | 3/3 | 0/3 | | 0.8.2 c09c797 | CyanBun96 |
