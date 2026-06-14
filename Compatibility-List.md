@@ -95,3 +95,4 @@ Name of the tester.
 | Mod | Liminal Spaces Jam | 3/3 | 3/3 | 2/3 | | 0.8.2 f17f4a6 | CyanBun96 |
 | Mod | Quake From Memory | 3/3 | 3/3 | 0/3 | | 0.8.2 c09c797 | CyanBun96 |
 | Mod | Re:Paint (season1) | 3/3 | 3/3 | 0/3 | | 0.8.2 c09c797 | CyanBun96 |
+| Mod | Map-Center's Quake 30th Anniversary Jam | 2/3 | 2/3 | 1/3 | | 0.8.2 c09c797 | CyanBun96 |
