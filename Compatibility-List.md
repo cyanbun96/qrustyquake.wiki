@@ -97,3 +97,4 @@ Name of the tester.
 | Mod | Re:Paint (season1) | 3/3 | 3/3 | 0/3 | | 0.8.2 c09c797 | CyanBun96 |
 | Mod | Map-Center's Quake 30th Anniversary Jam | 2/3 | 2/3 | 1/3 | | 0.8.2 c09c797 | CyanBun96 |
 | Map | The Scorched City | 2/3 | 3/3 | 0/3 | | 0.8.2 c09c797 | CyanBun96 |
+| Mod | The Scrapped Dimension | 3/3 | 3/3 | 0/3 | | 0.8.2 2b78057 | CyanBun96 |
