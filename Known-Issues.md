@@ -6,9 +6,9 @@ Lit water is broken in Ritual (fixed in d2071e3)
 
 Quake From Memory's e2m1 has broken lit water (fixed in e2542c5)
 
-## Will attempt to fix:
+Emscripten build hangs when a modal message should appear (fixed in c576122)
 
-Emscripten build hangs when a modal message should appear
+## Will attempt to fix:
 
 Emscripten build crashes with "SV_Physics: bad movetype 3" when trying to save
 
