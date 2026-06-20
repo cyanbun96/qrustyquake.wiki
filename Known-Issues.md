@@ -8,7 +8,7 @@ Quake From Memory's e2m1 has broken lit water (fixed in e2542c5)
 
 ## Will attempt to fix:
 
-Emscripten build hangs when starting a new game when a game is already started (when the modal message should appear)
+Emscripten build hangs when a modal message should appear
 
 Emscripten build crashes with "SV_Physics: bad movetype 3" when trying to save
 
