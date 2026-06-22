@@ -12,6 +12,8 @@ Emscripten build hangs when a modal message should appear (fixed in c576122)
 
 Emscripten build crashes with "SV_Physics: bad movetype 3" when trying to save
 
+Centerprint messages sometimes don't get printed entirely when they could've due to their length
+
 ## Will NOT fix, probably:
 
 Low performance on some modern maps (impossible to fix without a major engine redesign)
