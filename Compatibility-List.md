@@ -100,3 +100,4 @@ Name of the tester.
 | Mod | The Scrapped Dimension | 3/3 | 3/3 | 0/3 | | 0.8.2 2b78057 | CyanBun96 |
 | Mod | Quake 30th Anniversary Limits Jam | 3/3 | 3/3 | 0/3 | | 0.8.3 | CyanBun96 |
 | Mod | Quake 30th Anniversary 1024 Jam | 1/3 | 2/3 | 1/3 | | 0.8.3 | CyanBun96 |
+| Mod | Bestiary Jam | 3/3 | 3/3 | 1/3 | Requires "sv_protocol 999", which is default since 12eb9fe | 0.8.3 | CyanBun96 |
