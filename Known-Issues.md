@@ -1,10 +1,10 @@
 ## Fixed in development version:
 
+Centerprint messages sometimes don't get printed entirely when they could've due to their length (fixed in e4601af)
+
 ## Will attempt to fix:
 
 Emscripten build crashes with "SV_Physics: bad movetype 3" when trying to save
-
-Centerprint messages sometimes don't get printed entirely when they could've due to their length
 
 ## Will NOT fix, probably:
 
