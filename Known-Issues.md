@@ -6,6 +6,8 @@ Centerprint messages sometimes don't get printed entirely when they could've due
 
 Emscripten build crashes with "SV_Physics: bad movetype 3" when trying to save
 
+Windows build crashes on high resolutions (>=1440p)
+
 ## Will NOT fix, probably:
 
 Low performance on some modern maps (impossible to fix without a major engine redesign)
