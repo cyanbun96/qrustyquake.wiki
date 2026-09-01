@@ -8,7 +8,7 @@ Emscripten build crashes with "SV_Physics: bad movetype 3" when trying to save
 
 Windows build crashes on high resolutions (>=1440p)
 
-Mouse cursor doesn't show up after mg3 ending when entering the menu, even if uimouse is on
+Mouse cursor doesn't show up after mg3 true ending when entering the menu, even if uimouse is on
 
 ## Will NOT fix, probably:
 
