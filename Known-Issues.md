@@ -12,7 +12,7 @@ Mouse cursor doesn't show up after mg3 true ending when entering the menu, even 
 
 ## Will NOT fix, probably:
 
-Low performance on some modern maps (impossible to fix without a major engine redesign)
+Low performance on some modern maps (impossible to fix without a major engine redesign) (can be somewhat alleviated with "coarse occlusion" since 8607712) 
 
 Multiple translucent surfaces on top of each other only display the closest one
 
