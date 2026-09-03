@@ -4,11 +4,11 @@ Centerprint messages sometimes don't get printed entirely when they could've due
 
 Windows build crashes on resolutions with width >= 2048 (f3f9a25)
 
+Mouse cursor doesn't show up after mg3 true ending when entering the menu, even if uimouse is on (5710ee2)
+
 ## Will attempt to fix:
 
 Emscripten build crashes with "SV_Physics: bad movetype 3" when trying to save
-
-Mouse cursor doesn't show up after mg3 true ending when entering the menu, even if uimouse is on
 
 ## Will NOT fix, probably:
 
