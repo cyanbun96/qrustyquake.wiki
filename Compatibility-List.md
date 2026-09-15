@@ -103,3 +103,4 @@ Name of the tester.
 | Mod | Quake 30th Anniversary 1024 Jam | 1/3 | 2/3 | 1/3 | | 0.8.3 | CyanBun96 |
 | Mod | Bestiary Jam | 3/3 | 3/3 | 1/3 | Requires "sv_protocol 999", which is default since 12eb9fe | 0.8.3 | CyanBun96 |
 | Mod | Tremor | 3/3 | 3/3 | 0/3 | | 0.8.3 | CyanBun96 |
+| Mod | SM229 - Six Textures #3 | 3/3 | 3/3 | 2/3 | | 0.9.0 | CyanBun96 |
