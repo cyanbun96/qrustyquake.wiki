@@ -1,14 +1,8 @@
 ## Fixed in development version:
 
-Centerprint messages sometimes don't get printed entirely when they could've due to their length (fixed in e4601af)
-
-Windows build crashes on resolutions with width >= 2048 (f3f9a25)
-
-Mouse cursor doesn't show up after mg3 true ending when entering the menu, even if uimouse is on (5710ee2)
-
-Emscripten build sometimes crashes with "SV_Physics: bad movetype 3" when trying to save (c29f0fb)
-
 ## Will attempt to fix:
+
+Custom palettes for UI and world seem to be misbehaving
 
 ## Will NOT fix, probably:
 
