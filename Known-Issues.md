@@ -2,8 +2,6 @@
 
 ## Will attempt to fix:
 
-Custom palettes for UI and world seem to be misbehaving
-
 ## Will NOT fix, probably:
 
 Low performance on some modern maps (impossible to fix without a major engine redesign) (can be somewhat alleviated with "coarse occlusion" since 8607712) 
