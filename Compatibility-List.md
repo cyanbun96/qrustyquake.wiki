@@ -112,3 +112,4 @@ Name of the tester.
 | Map | Imhotep's Legacy | 2/3 | 2/3 | 1/3 | | 0.9.0 f472153 | CyanBun96 |
 | Map | 37th Relic Retrieval | 3/3 | 3/3 | 0/3 | | 0.9.0 f472153 | CyanBun96 |
 | Map | Sanguine Sanctum | 3/3 | 3/3 | 0/3 | | 0.9.0 f472153 | CyanBun96 |
+| Map | A Verdant Dawn | 2/3 | 3/3 | 0/3 | | 0.9.0 f472153 | CyanBun96 |
