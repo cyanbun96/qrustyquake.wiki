@@ -114,3 +114,4 @@ Name of the tester.
 | Map | Sanguine Sanctum | 3/3 | 3/3 | 0/3 | | 0.9.0 f472153 | CyanBun96 |
 | Map | A Verdant Dawn | 2/3 | 3/3 | 0/3 | | 0.9.0 f472153 | CyanBun96 |
 | Map | The Purifier | 3/3 | 3/3 | 0/3 | The Vore model included in pak0.pak appears to be corrupt, causing crashes with r_lerpmodels 1. Replacing it with shalrath.mdl from id1's pak1.pak fixes the crash | 0.9.0 f472153 | CyanBun96 |
+| Mod | Alkaline 1.2 | 0/3 | --- | --- | alk_corrupt is practically unplayable due to performance, plenty of other maps are fine | 0.9.0 f472153 | CyanBun96 |
