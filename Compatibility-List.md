@@ -117,3 +117,4 @@ Name of the tester.
 | Mod | Alkaline 1.2 | 0/3 | --- | --- | alk_corrupt is practically unplayable due to performance, plenty of other maps are fine | 0.9.0 f472153 | CyanBun96 |
 | Map | Day of the Lords | 3/3 | 3/3 | 0/3 | | 0.9.0 f472153 | CyanBun96 |
 | Map | Dead Memories | 3/3 | 3/3 | 0/3 | | 0.9.0 5ae5d5e | CyanBun96 |
+| Map | Oozing Blasphemy | 2/3 | 3/3 | 1/3 | | 0.9.0 5ae5d5e | CyanBun96 |
