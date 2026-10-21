@@ -2,6 +2,8 @@
 
 ## Will attempt to fix:
 
+demo2 from LibreQuake (v0.09-beta) crashes the game
+
 ## Will NOT fix, probably:
 
 Low performance on some modern maps (impossible to fix without a major engine redesign) (can be somewhat alleviated with "coarse occlusion" since 8607712) 
