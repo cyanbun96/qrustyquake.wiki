@@ -1,8 +1,8 @@
 ## Fixed in development version:
 
-## Will attempt to fix:
+demo2 from LibreQuake (v0.09-beta) crashes the game (fixed in d09442b)
 
-demo2 from LibreQuake (v0.09-beta) crashes the game
+## Will attempt to fix:
 
 ## Will NOT fix, probably:
 
