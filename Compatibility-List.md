@@ -67,7 +67,7 @@ Name of the tester.
 | Mod | Dimension of the Machine | 2/3 | 2/3 | 1/3 | Launch horde maps manually | 0.8.1 | CyanBun96 |
 | Mod | Dawn of the Machine | 1/3 | 2/3 | 1/3 | Keep r_coarseocclusion on to help with performance in some bigger areas | 0.9.0 | CyanBun96 |
 | Mod | Ter Shibboleth: Drake Redux | 0/3 | 0/3 | 3/3 | Unplayable | 0.8.1 | CyanBun96 |
-| Mod | Quake64 | --- | --- | --- | Unsupported | 0.8.1 | CyanBun96 |
+| Mod | Quake64 | 3/3 | 3/3 | 2/3 | Support added in e7fe031, though it doesn't really look right | 0.9.0 e7fe031 | CyanBun96 |
 | Map | Slip Tripping (markiesm1) | 3/3 | 3/3 | 0/3 | | 0.8.1 | CyanBun96 |
 | Mod | Arcane Dimensions (1.81) | 2/3 | 2/3 | 1/3 | Custom HUDs switching (bound to 'h' by default) is sometimes broken after a level change (AD bug, type "cmd csqcping" in console to fix) | 0.8.1 | CyanBun96 |
 | Mod | Underdark Overbright (1.1) | 3/3 | 2/3 | 0/3 | | 0.8.1 | CyanBun96 |
