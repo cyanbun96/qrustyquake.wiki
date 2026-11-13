@@ -108,7 +108,7 @@ Name of the tester.
 | Mod | The Circulation of Shadows | 3/3 | 2/3 | 1/3 | | 0.9.0 15ab457 | CyanBun96 |
 | Mod | Explore Jam 2 | 3/3 | 2/3 | 1/3 | | 0.9.0 741b385 | CyanBun96 |
 | Mod | Retro Jam 6 - Egyptian theme | 3/3 | 3/3 | 1/3 | retrojam6_danzadan works since 0fd6581. Set "rebuild mipmaps" to ON to avoid some broken fullbright textures | 0.9.0 0fd6581 | CyanBun96 |
-| Mod | Rooftops Jam | 0/3 | --- | --- | Some maps are playable, a sizeable portion is not, with <10 FPS being common | 0.9.0 | CyanBun96 |
+| Mod | Rooftops Jam | 3/3 | 2/3 | 2/3 | | 0.9.0 a3cd3a7 | CyanBun96 |
 | Map | Imhotep's Legacy | 2/3 | 2/3 | 1/3 | | 0.9.0 f472153 | CyanBun96 |
 | Map | 37th Relic Retrieval | 3/3 | 3/3 | 0/3 | | 0.9.0 f472153 | CyanBun96 |
 | Map | Sanguine Sanctum | 3/3 | 3/3 | 0/3 | | 0.9.0 f472153 | CyanBun96 |
