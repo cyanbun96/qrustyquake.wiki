@@ -120,3 +120,4 @@ Name of the tester.
 | Map | Oozing Blasphemy | 2/3 | 3/3 | 1/3 | | 0.9.0 5ae5d5e | CyanBun96 |
 | Mod | LibreQuake (v0.09-beta) | 3/3 | 2/3 | 1/3 | Full version not out at the time of review | 0.9.0 8383539 | CyanBun96 |
 | Mod | Immortal | 1/3 | 2/3 | 2/3 | | 0.9.0 06f6fbc | CyanBun96 |
+| Mod | Sewer Jam 3 | 2/3 | 3/3 | 1/3 | | 0.9.0 a735775 | CyanBun96 |
