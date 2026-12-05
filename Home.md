@@ -1,12 +1,12 @@
 Welcome to the Qrusty Quake wiki!
 
-Want to know whether a mod is worth playing in Qrusty, or want to share your experience?
+Want to know whether a mod is worth playing in Qrusty, or to share your experience?
 [Compatibility list](https://github.com/cyanbun96/qrustyquake/wiki/Compatibility-List)
 
 Want a list of all the new console variables?
 [Console variables](https://github.com/cyanbun96/qrustyquake/wiki/Console-variables) 
 
-Want to report an issue? Check if it's already been discovered?
+Want to report an issue? Check if it's already been discovered!
 [Known issues](https://github.com/cyanbun96/qrustyquake/wiki/Known-Issues)
 
 Want to learn more about how the engine works?
