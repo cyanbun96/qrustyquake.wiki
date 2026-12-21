@@ -123,3 +123,4 @@ Name of the tester.
 | Mod | Sewer Jam 3 | 2/3 | 3/3 | 1/3 | | 0.9.0 a735775 | CyanBun96 |
 | Mod | Peril 3.0 | 2/3 | 2/3 | 2/3 | Most glitches and artifacts are present in other engines too | 1.0.2 | CyanBun96 |
 | Mod | HROT Jam | 3/3 | 3/3 | 0/3 | | 1.0.3 4278d25 | CyanBun96 |
+| Map | Io. Loki Patera. | 3/3 | 3/3 | 0/3 | | 1.0.3 4278d25 | CyanBun96 |
